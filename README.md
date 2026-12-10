@@ -17,9 +17,45 @@
 "</h3>
 <h5 align="center" style="italics">-A Connoisseur of Aesthetics-</h5>
 
-<h6 align="justify">I am currently pursuing my Bachelor of Technology degree in Core Computer Science Engineering at Vellore Institute of Technology, Bhopal. I'm training to become a Software Developer. I've also finished front-end web development, and I'm on my way to becoming a Full-Stack Web Developer. I've become proficient in Python, C++, and Object-Oriented Programming thanks to my college curriculum. Additionally, I've improved in fundamental areas like Applied Linear Algebra, Discrete Mathematics & Graph Theory, Calculus & Laplace Transforms. I have also studied Digital Logic Design, Electric Circuits & Systems, Computational Linguistics, Engineering Physics, and Computer Architecture & Organisation. In addition to these, I'm actively working on React and Next JS Frameworks.</h6>
+<p align="center"><b>AI engineer. I build AI agents and voice AI that run in production.</b></p>
 
-<h6>I’m currently learning <a href="https://react.dev/"> ReactJS</a>, <a href="https://en.wikipedia.org/wiki/Machine_learning">Machine Learning</a> & <a href="https://en.wikipedia.org/wiki/Digital_Signature_Algorithm">DSA</a> <br> I’m looking for help with <a href="https://en.wikipedia.org/wiki/Cloud_computing">Cloud Computing</a> as I plan to work on it in the future.<p align="right"> <a href="https://twitter.com/anishsukhramani" target="blank"><img src="https://img.shields.io/twitter/follow/anishsukhramani?logo=twitter&style=for-the-badge" alt="anishsukhramani" /></a> </p></h6>
+<p align="center">
+  <a href="https://www.upwork.com/freelancers/~01b73ee54f468db64b"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a>
+  <a href="https://www.linkedin.com/in/anishsukhramani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://anishsukhramani.com"><img src="https://img.shields.io/badge/Blog-anishsukhramani.com-111111?style=for-the-badge" alt="Blog" /></a>
+</p>
+
+---
+
+### About
+
+I spent nearly 2 years at a Silicon Valley healthcare AI startup as the engineer responsible for a production voice AI pipeline: an AI receptionist for US dental and medical practices, handling **72,000+ calls a month across 200+ healthcare locations**. I built features, debugged live calls, fixed failures and refactored the code, and resolved **85+ production bugs** along the way.
+
+That work taught me where AI agents actually break: missing state, bad tool arguments, prompts that fight each other, and slow or interrupted turns. I build with tests, evals and tracing from the start.
+
+### What I build
+
+- **AI agents** that call tools and connect to CRMs, calendars, databases and APIs
+- **LLM apps and RAG** over your documents, with structured outputs
+- **AI MVPs and SaaS** products, from first commit to first users
+- **Real-time voice agents** on LiveKit, OpenAI and Ultravox, from receptionists to booking agents
+- **Fixes for AI that misbehaves:** hallucinations, loops, wrong tool calls, voice lag and failed transfers
+
+### Featured project
+
+**[FrontDesk](https://github.com/AnishSukhramani/frontDeskAgent)**: an open-source AI voice receptionist that verifies callers and books, reschedules and cancels appointments. Built on LiveKit and OpenAI GPT-Live, with a Django API, Postgres, Langfuse tracing, unit tests and a 40-scenario eval suite.
+
+### Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,rust,react,nextjs,django,postgres,docker,gcp,git" alt="Python, TypeScript, Rust, React, Next.js, Django, PostgreSQL, Docker, GCP, Git" />
+</p>
+
+Also: OpenAI API, LiveKit, Ultravox, Langfuse
+
+### Writing
+
+Technical retrospectives on [anishsukhramani.com](https://anishsukhramani.com).
 
 
 <h4 align="left">Languages and Tools:</h4>
